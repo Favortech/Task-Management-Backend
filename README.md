@@ -2,7 +2,7 @@
 
 REST API for a simple task manager. Built with **Node.js, Express 5 and TypeScript**, storing data in **Microsoft SQL Server** and tested with **Mocha**.
 
-The React front end lives in the companion repository, **Task Management Frontend**.
+The React front end lives in the companion repository: [Task-Management-Frontend](https://github.com/Favortech/Task-Management-Frontend).
 
 ## Tech stack
 
