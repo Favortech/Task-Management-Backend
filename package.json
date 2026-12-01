@@ -1,0 +1,43 @@
+{
+  "name": "task-management-backend",
+  "version": "1.0.0",
+  "description": "REST API for the Task Management app, built with Express, TypeScript and SQL Server.",
+  "private": true,
+  "type": "commonjs",
+  "main": "dist/main/server.js",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "dev": "tsx watch src/main/server.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/main/server.js",
+    "typecheck": "tsc --noEmit",
+    "test": "mocha",
+    "db:setup": "tsx scripts/setup-database.ts"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "helmet": "^8.3.0",
+    "morgan": "^1.12.1",
+    "mssql": "^12.8.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/mocha": "^10.0.10",
+    "@types/morgan": "^1.9.10",
+    "@types/mssql": "^12.3.2",
+    "@types/node": "^26.6.11",
+    "@types/supertest": "^7.2.1",
+    "mocha": "^12.0.3",
+    "supertest": "^7.3.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "optionalDependencies": {
+    "msnodesqlv8": "^6.3.0"
+  }
+}
